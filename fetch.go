@@ -149,7 +149,7 @@ func fetchPullRequests(queryString string, limit int) ([]RepositoryItem, error) 
 	}
 
 	var query = searchQuery{}
-	variables := map[string]interface{}{
+	variables := map[string]any{
 		"first": graphql.Int(limit),
 		"query": graphql.String(queryString),
 	}
